@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AIで動画編集のコストが下がるほど、人間の本能に訴えるコンテンツだけが残る流れは加速するという見立てを2人で話している。 5年前は目新しかったショート動画も今は日常になり、珍しさだけでは見てもらえなくなったと指摘している。 残る勝負は冒頭のフックとコンセプト設計、つまり起きたことを「みんなが知りたい・面白い」切り口に一">
+<title>ショート動画で勝つ奴の条件</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', sans-serif; color: #1a1a1a; background: #f8f9fa; line-height: 1.8; }
+  .container { max-width: 820px; margin: 0 auto; padding: 24px 20px 60px; }
+  header { margin-bottom: 32px; }
+  h1 { font-size: 1.6em; font-weight: 700; margin-bottom: 12px; line-height: 1.4; }
+  .thumbnail { width: 100%; max-width: 480px; border-radius: 8px; margin-bottom: 16px; }
+  .video-link { display: inline-block; background: #ff0000; color: #fff; padding: 8px 20px; border-radius: 6px; text-decoration: none; font-size: 0.9em; font-weight: 600; margin-bottom: 16px; }
+  .video-link:hover { background: #cc0000; }
+  .meta-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; margin-bottom: 16px; padding: 16px; background: #fff; border-radius: 8px; border: 1px solid #e8e8e8; }
+  .meta-item { display: flex; gap: 8px; font-size: 0.88em; }
+  .meta-label { color: #666; white-space: nowrap; }
+  .meta-label::after { content: ":"; }
+  .meta-value { color: #1a1a1a; font-weight: 500; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+  .tag { background: #e8f0fe; color: #1a73e8; padding: 2px 10px; border-radius: 12px; font-size: 0.8em; }
+  h2 { font-size: 1.15em; font-weight: 700; margin-bottom: 12px; padding-bottom: 6px; border-bottom: 2px solid #1a73e8; color: #1a73e8; }
+  section { background: #fff; border-radius: 8px; border: 1px solid #e8e8e8; padding: 20px 24px; margin-bottom: 20px; }
+  .summary-list { padding-left: 20px; }
+  .summary-list li { margin-bottom: 8px; font-size: 0.95em; }
+  .content-block { font-size: 0.92em; }
+  .content-block p { margin-bottom: 12px; }
+  .content-block .section-heading { font-weight: 700; color: #333; margin-top: 16px; margin-bottom: 4px; }
+  .keypoints p { padding-left: 8px; border-left: 3px solid #fbbc04; margin-bottom: 8px; }
+  .swipe { background: #fef7ff; border-radius: 4px; }
+  .transcript { font-size: 0.88em; line-height: 2; color: #333; }
+  .transcript p { margin-bottom: 12px; }
+  details { cursor: pointer; }
+  details summary { font-size: 0.9em; color: #1a73e8; padding: 8px 0; font-weight: 500; }
+  details[open] summary { margin-bottom: 16px; }
+  .back-link { display: inline-block; margin-bottom: 16px; color: #1a73e8; text-decoration: none; font-size: 0.9em; }
+  .back-link:hover { text-decoration: underline; }
+  footer { text-align: center; color: #999; font-size: 0.8em; margin-top: 40px; padding-top: 20px; border-top: 1px solid #eee; }
+</style>
+</head>
+<body>
+<div class="container">
+  <a href="index.html" class="back-link">← 一覧に戻る</a>
+  <header>
+    <img src="https://img.youtube.com/vi/PUpb621yGbg/hqdefault.jpg" class="thumbnail" alt="サムネイル">
+    <h1>ショート動画で勝つ奴の条件</h1>
+    <a href="https://www.youtube.com/watch?v=PUpb621yGbg" target="_blank" class="video-link">YouTube で視聴</a>
+    <div class="meta-grid"><div class="meta-item"><span class="meta-label">種別</span><span class="meta-value">YouTube</span></div>
+<div class="meta-item"><span class="meta-label">チャンネル</span><span class="meta-value">美しくバズる技術</span></div>
+<div class="meta-item"><span class="meta-label">ジャンル</span><span class="meta-value">テクノロジー</span></div>
+<div class="meta-item"><span class="meta-label">カテゴリ</span><span class="meta-value">external_knowledge</span></div>
+<div class="meta-item"><span class="meta-label">動画時間</span><span class="meta-value">1分6秒</span></div>
+<div class="meta-item"><span class="meta-label">文字起こし方式</span><span class="meta-value">GPT-4o Transcribe</span></div>
+<div class="meta-item"><span class="meta-label">話者</span><span class="meta-value">A, B</span></div>
+<div class="meta-item"><span class="meta-label">再生回数</span><span class="meta-value">202</span></div>
+<div class="meta-item"><span class="meta-label">いいね</span><span class="meta-value">3</span></div></div>
+    <div class="tags"><span class="tag">#ショート動画</span> <span class="tag">#冒頭フック</span> <span class="tag">#コンセプト設計</span> <span class="tag">#AI動画編集</span> <span class="tag">#本能コンテンツ</span> <span class="tag">#切り口変換</span> <span class="tag">#外部ナレッジ</span> <span class="tag">#スワイプファイル</span> <span class="tag">#美しくバズる技術</span></div>
+  </header>
+  
+<section>
+  <h2>3行要約</h2>
+  <ul class="summary-list"><li>AIで動画編集のコストが下がるほど、人間の本能に訴えるコンテンツだけが残る流れは加速するという見立てを2人で話している。</li>
+<li>5年前は目新しかったショート動画も今は日常になり、珍しさだけでは見てもらえなくなったと指摘している。</li>
+<li>残る勝負は冒頭のフックとコンセプト設計、つまり起きたことを「みんなが知りたい・面白い」切り口に一瞬で変える筋力と瞬発力で、スポーツに近い単純なゲームだと結論づけている。</li></ul>
+</section>
+<section>
+  <h2>内容整理</h2>
+  <div class="content-block"><p class="section-heading">AIで編集コストが下がり、本能に訴える内容が残る</p>
+<p>話者Bは、AIの動画編集がどんどん上達していると話す。そのうえで、対談の前半で山本さんが話したとされる「本能に基づくコンテンツが残る」流れは、AIで制作コストが下がるほど加速すると見ている。編集の技術で差がつかなくなるほど、人の本能に刺さるかどうかで勝負が決まるという整理になる。</p>
+<p class="section-heading">ショート動画は「特別」から「日常」へ</p>
+<p>話者Aは、ショート動画が日常になったと指摘する。5年前なら目新しく特別なものとして面白がられたが、今はありふれたものになった。形式が珍しいだけでは、もう見てもらえない。</p>
+<p class="section-heading">最後に残るのは冒頭フックとコンセプト設計</p>
+<p>話者Aは、ある人物（文字起こしでは「パラドソロスさん」。正確な名前は聞き取れていない）がずっと言っている「冒頭フックとコンセプト設計」しか残らないと話す。中身は、起きた出来事を「みんなが知りたい」「面白い」「聞きたい」切り口にパッと変える筋力と瞬発力。それだけのゲームで、ルールが単純なぶんスポーツに近いと例えている。</p></div>
+</section>
+<section>
+  <h2>キーポイント</h2>
+  <div class="content-block keypoints"><p>[00:08] 不明（話者B）: 「本能に基づくコンテンツが残ってくるような流れは、さらに加速しそうですよね。AIでどんどんコストが下がるというか。」</p>
+<p>[00:29] 不明（話者A）: 「特別な目新しいもので面白いと思えたものが、ただの日常になったって感じですね。」</p>
+<p>[00:34] 不明（話者A）: 「起きたことを「みんなが知りたい」「面白い」「聞きたい」という切り口にパッと変換できる筋力、その瞬発力みたいな、それだけのゲームじゃないですかね。」</p>
+<p>[01:00] 不明（話者A）: 「超単純なゲームだから、スポーツに近いかもしれないですよね。」</p></div>
+</section>
+<section>
+  <h2>スワイプファイル分析</h2>
+  <div class="content-block swipe"><p class="section-heading">コンテンツ構成</p>
+<p>長尺の対談から約1分を切り出したクリップ構成。冒頭はB（00:04）の「AIの動画編集がすごくなっている」という、視聴者も知っている時代の変化から入る。直前に発言途中の切れ端（00:00）が残っており、文脈の途中から始まる切り抜きらしい入り方になっている。続いてAが「ショート動画は日常になった」と問題を示し、5年前との比較で変化を実感させる。最後に「冒頭フックとコンセプト設計しか残らない」「スポーツに近い」と結論を言い切って終わる。時代の変化→問題の提示→結論の言い切りという3段の流れで、タイトル「ショート動画で勝つ奴の条件」への答えを1分以内に出し切っている。</p>
+<p class="section-heading">参考ポイント</p>
+<p>[&#x27;タイトルを「勝つ奴の条件」という問いの形にし、動画の結論（冒頭フックとコンセプト設計）がその答えになるよう対応させている&#x27;, &#x27;「5年前なら目新しかった→今は日常」という時間の比較で、視聴者自身の実感に訴えて同意を取っている&#x27;, &#x27;「それだけのゲーム」「スポーツに近い」と、複雑な話を単純な例えで言い切っており、記憶に残るパンチラインになっている&#x27;, &#x27;長尺の対談から、1つの問いに1つの答えが完結する約1分だけを切り出すのは、対談素材をショート化するときの型として使える&#x27;, &#x27;「さっきの〜」という本編への言及を残すことで、切り抜きから本編・関連動画へ興味を引く導線になる&#x27;, &#x27;冒頭が発言途中から始まる切り方は、視聴者を会話の途中に放り込んで引き込む効果がある。ただし話者の発言が途切れて見えるため、テロップで補う前提で使うとよい&#x27;]</p></div>
+</section>
+<section>
+  <h2>整形済み文字起こし（全文）</h2>
+  <details>
+    <summary>展開して表示（657文字）</summary>
+    <div class="transcript"><p>**A:** [00:00] ゲームの中でも勝つやつって、でも服がうまいかどうかになっ……</p>
+<p>**B:** [00:04] AIもどんどん動画編集がすごくなってるじゃないですか。</p>
+<p>**B:** [00:08] でも、さっき山本さんがおっしゃってた本能に基づくコンテンツが残ってくるような流れは、さらに加速しそうですよね。AIでどんどんコストが下がるというか。</p>
+<p>**A:** [00:19] ただ、ショート動画は日常になってしまったって感じですよね。</p>
+<p>**A:** [00:24] これが5年前だったら、すごい目新しいコンテンツ……</p>
+<p>**B:** [00:27] 確か……</p>
+<p>**A:** [00:28] ……だった。</p>
+<p>**B:** [00:28] ……に、特別な感じだった。</p>
+<p>**A:** [00:29] 特別な目新しいもので面白いと思えたものが、ただの日常になったって感じですね。</p>
+<p>**A:** [00:34] パラドソロスさんがずっと言い続けてる冒頭フックとコンセプト設計、そこしか残らないかなという感じはしますよね。さっきのYouTubeでも同じような話をしてるんですけど、起きたことを「みんなが知りたい」「面白い」「聞きたい」という切り口にパッと変換できる筋力、その瞬発力みたいな、それだけのゲームじゃないですかね。</p>
+<p>**A:** [01:00] 超単純なゲームだから、スポーツに近いかもしれないですよね。</p>
+<p>**B:** [01:04] うん。</p>
+<p>**A:** [01:04] もはやね。</p></div>
+  </details>
+</section>
+  <footer>動画ナレッジ化システム — 自動生成</footer>
+</div>
+</body>
+</html>
